@@ -5,5 +5,4 @@ pages_build_output_dir = "./public"
 [[d1_databases]]
 binding = "DB"
 database_name = "wellbeing-db"
-# ↓ `npx wrangler d1 create wellbeing-db` を実行すると表示される database_id に置き換えてください
-database_id = "ここに database_id を貼り付け"
+database_id = "4b44cd80-7ee6-4e28-80f9-83b3e6c06802"
