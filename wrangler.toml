@@ -1,0 +1,9 @@
+name = "wellbeing-shindan"
+compatibility_date = "2026-09-01"
+pages_build_output_dir = "./public"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "wellbeing-db"
+# ↓ `npx wrangler d1 create wellbeing-db` を実行すると表示される database_id に置き換えてください
+database_id = "ここに database_id を貼り付け"

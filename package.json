@@ -1,0 +1,16 @@
+{
+  "name": "wellbeing-shindan",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "description": "ウェルビーイング診断帳 + 管理画面（Cloudflare Pages + D1）",
+  "scripts": {
+    "db:init:local": "wrangler d1 execute wellbeing-db --local --file=./schema.sql",
+    "db:init:remote": "wrangler d1 execute wellbeing-db --remote --file=./schema.sql",
+    "dev": "wrangler pages dev",
+    "deploy": "wrangler pages deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
